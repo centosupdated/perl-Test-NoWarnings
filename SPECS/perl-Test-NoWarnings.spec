@@ -3,7 +3,7 @@
 
 Name:           perl-Test-NoWarnings
 Version:        1.04
-Release:        15%{?dist}
+Release:        16%{?dist}
 Summary:        Make sure you didn't emit any warnings while testing
 License:        LGPLv2+
 URL:            http://search.cpan.org/dist/Test-NoWarnings/
@@ -62,6 +62,9 @@ make test
 %{_mandir}/man3/*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 1.04-16
+- Rebuild with enable hardening (bug #1636329)
+
 * Wed Apr 04 2018 Petr Pisar <ppisar@redhat.com> - 1.04-15
 - Modernize spec file
 
